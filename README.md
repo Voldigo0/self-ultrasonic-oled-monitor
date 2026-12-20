@@ -16,7 +16,7 @@ The firmware measures distance using a 10 µs ultrasonic trigger pulse on `GPIO 
 | Component | Details / Value | Notes |
 | :--- | :--- | :--- |
 | Microcontroller | ESP32 Dev Board | `TODO: exact board model` |
-| Ultrasonic Sensor | Ultrasonic Rangefinder (e.g., HC-SR04) | 10 µs trigger / echo; `TODO: exact module & 5V-to-3.3V echo level shifting/divider details` |
+| Ultrasonic Sensor | Ultrasonic distance sensor (`TODO: exact module`) | 10 µs trigger / echo; `TODO: 5V-to-3.3V echo level shifting/divider details` |
 | OLED Display | SH1106 128x64 I2C OLED (`0x3C`) | Driven via `U8g2lib` (`U8G2_SH1106_128X64_NONAME_F_HW_I2C`) |
 | Audio Output | Passive Buzzer | Driven via `tone()` on `GPIO 19` |
 
