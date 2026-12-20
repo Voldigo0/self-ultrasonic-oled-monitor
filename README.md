@@ -15,8 +15,8 @@ The firmware measures distance using a 10 µs ultrasonic trigger pulse on `GPIO 
 
 | Component | Details / Value | Notes |
 | :--- | :--- | :--- |
-| Microcontroller | ESP32 Dev Board | `TODO: exact board model` |
-| Ultrasonic Sensor | Ultrasonic distance sensor (`TODO: exact module`) | 10 µs trigger / echo; `TODO: 5V-to-3.3V echo level shifting/divider details` |
+| Microcontroller | ESP32 Dev Board | <!-- TODO: exact board model --> |
+| Ultrasonic Sensor | Ultrasonic distance sensor | 10 µs trigger / echo <!-- TODO: exact module & 5V-to-3.3V echo level shifting/divider details --> |
 | OLED Display | SH1106 128x64 I2C OLED (`0x3C`) | Driven via `U8g2lib` (`U8G2_SH1106_128X64_NONAME_F_HW_I2C`) |
 | Audio Output | Passive Buzzer | Driven via `tone()` on `GPIO 19` |
 
@@ -32,7 +32,7 @@ Pin mapping extracted directly from [Distance_Detection_Code.ino](src/Distance_D
 | Ultrasonic Echo | `echoPin` | `GPIO 18` | Input | `pulseIn(..., HIGH, 30000)` |
 | Passive Buzzer | `buzzerPin` | `GPIO 19` | Output (`tone`) | Active when `0 < distanceCm <= 50` |
 
-> `TODO: add full wiring diagram / schematic and power/voltage-divider notes in docs/`
+<!-- TODO: add full wiring diagram / schematic and power/voltage-divider notes in docs/ -->
 
 ## How It Works
 
@@ -54,12 +54,12 @@ flowchart TD
 
 ## Challenges and What I Learned
 
-- `TODO: add notes on SH1106 vs SSD1306 controller selection and ultrasonic echo timeout tuning`
+<!-- TODO: add notes on SH1106 vs SSD1306 controller selection and ultrasonic echo timeout tuning -->
 
 ## Results
 
 - Displays live distance readings (`cm`) or `"Out of Range"` (`<= 0` or `> 400 cm`) on the SH1106 OLED and scales buzzer pitch/duration within `50 cm`.
-- `TODO: add YouTube demo link and test notes`
+<!-- TODO: add YouTube demo link and test notes -->
 
 ## How to Build / Run
 
